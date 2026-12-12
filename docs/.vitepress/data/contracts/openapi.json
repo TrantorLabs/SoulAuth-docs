@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "SoulAuth",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "description": "Actor-native identity and authentication infrastructure. Endpoint surface only; payload schemas are not yet frozen.",
     "license": {
       "name": "Apache-2.0",
@@ -2518,6 +2518,10 @@
         "properties": {
           "account_status": {
             "type": "object"
+          },
+          "auth_session_ref": {
+            "type": "string",
+            "description": "Original verified session ID; omitted when a legacy token has no session_id."
           },
           "created_at": {
             "type": "object"

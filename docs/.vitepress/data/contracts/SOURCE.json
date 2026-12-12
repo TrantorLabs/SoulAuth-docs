@@ -1,8 +1,8 @@
 {
   "repo": "SoulAuth",
-  "commit": "82ff8ae7f85e01ca64db87467ec11e57f45f1383",
-  "short": "82ff8ae",
-  "branch": "main",
-  "committedAt": "2026-09-21T11:36:20+08:00",
+  "commit": "f3a2408944bcc3a8085a734516b4329a64eff4e7",
+  "short": "f3a2408",
+  "branch": "fix/windows-canonical-node-delivery-20261212",
+  "committedAt": "2026-12-12T16:17:14+08:00",
   "dirty": false
 }
